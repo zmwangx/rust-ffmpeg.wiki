@@ -1,1 +1,3 @@
-Welcome to the rust-ffmpeg wiki!
+Welcome to the ffmpeg-next wiki!
+
+Anyone is welcome to share their knowledge here.
