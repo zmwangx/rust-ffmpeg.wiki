@@ -54,3 +54,7 @@ It does work, someone has done it. Not sure if `pkg-config` is a dead end, but u
 At some point a guide will probably be provided (when I get around to try to build this on Windows myself)... But contributions here are very welcome.
 
 In the meantime, you can find some tips on the issue tracker. See for instance [#7](https://github.com/zmwangx/rust-ffmpeg/issues/7) and [#9](https://github.com/zmwangx/rust-ffmpeg/issues/9).
+
+## Building on Raspberry Pi
+
+To build against an FFmpeg with rpi-specific patches (tell: `rpi` can be found in `ffmpeg -hwaccels`), the `rpi` feature needs to be enabled.
