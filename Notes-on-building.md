@@ -48,12 +48,15 @@ endif
 ```
 
 ## Building on Windows
+It works with GNU toolchain(haven't checked with MSVC), so you should:
+1. Install MSYS2
+2. In `.cargo/config` add ``` 
+[target.x86_64-pc-windows-gnu]
+linker = "C:\\msys64\\mingw64\\bin\\gcc.exe"
+```
+3. Install these packages: `pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-ffmpeg mingw-w64-x86_64-clang`
+4. Add `C:\msys64\mingw64\bin` to your `PATH` environment variable
 
-It does work, someone has done it. Not sure if `pkg-config` is a dead end, but using the `FFMPEG_DIR` env var should work.
-
-At some point a guide will probably be provided (when I get around to try to build this on Windows myself)... But contributions here are very welcome.
-
-In the meantime, you can find some tips on the issue tracker. See for instance [#7](https://github.com/zmwangx/rust-ffmpeg/issues/7) and [#9](https://github.com/zmwangx/rust-ffmpeg/issues/9).
 
 ## Building on Raspberry Pi
 
