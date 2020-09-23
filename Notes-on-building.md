@@ -51,8 +51,10 @@ endif
 It works with GNU toolchain(haven't checked with MSVC), so you should:
 1. Install MSYS2
 2. In `.cargo/config` add
-``` [target.x86_64-pc-windows-gnu]
-linker = "C:\\msys64\\mingw64\\bin\\gcc.exe"```
+`[target.x86_64-pc-windows-gnu]`
+
+`linker = "C:\\msys64\\mingw64\\bin\\gcc.exe"`
+
 3. Install these packages: `pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-ffmpeg mingw-w64-x86_64-clang`
 4. Add `C:\msys64\mingw64\bin` to your `PATH` environment variable
 
