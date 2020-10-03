@@ -24,6 +24,8 @@ At the moment **`codec` and `format`** are mandatory features, or `ffmpeg-sys-ne
 - Install FFmpeg (complete with headers) through any means, e.g. downloading a pre-built version from https://ffmpeg.org/download.html#build-windows. See `FFMPEG_DIR` to the directory containing `include` and `lib`.
 - `cargo build`.
 
+You can find an example in https://github.com/zmwangx/rust-ffmpeg/blob/master/.github/workflows/build.yml.
+
 ### GNU toolchain
 
 It works with GNU toolchain(haven't checked with MSVC), so you should:
