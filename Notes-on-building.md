@@ -23,6 +23,7 @@ At the moment **`codec` and `format`** are mandatory features, or `ffmpeg-sys-ne
 - Install LLVM (through official installer, Visual Studio, Chocolatey, or any other means), and add LLVM's `bin` path to `PATH`, or set `LIBCLANG_PATH` to that (see [`clang-sys` documentation](https://github.com/KyleMayes/clang-sys#environment-variables) for additional info).
 - Install FFmpeg (complete with headers) through any means, e.g. downloading a pre-built "full_build-shared" version from https://ffmpeg.org/download.html. Set `FFMPEG_DIR` to the directory containing `include` and `lib`.
 - `cargo build`.
+- Add FFmpeg's `bin` path to `PATH`
 
 You can find an example in https://github.com/zmwangx/rust-ffmpeg/blob/master/.github/workflows/build.yml.
 
