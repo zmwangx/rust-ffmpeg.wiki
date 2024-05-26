@@ -35,7 +35,7 @@ It works with GNU toolchain(haven't checked with MSVC), so you should:
 
    ```toml
    [target.x86_64-pc-windows-gnu]
-   linker = "C:\\msys64\\mingw64\\bin\\gcc.exe
+   linker = "C:\\msys64\\mingw64\\bin\\gcc.exe"
    ```
 
 3. Install these packages: `pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-ffmpeg mingw-w64-x86_64-clang`
